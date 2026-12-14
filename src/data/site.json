@@ -1,0 +1,255 @@
+{
+  "folder": "BabyKids",
+  "slug": "baby-kids",
+  "brand": "LITTLE DAYS",
+  "niche": "Baby & kids",
+  "slogan": "Small moments, big wonder.",
+  "line": "Thoughtful essentials for the early years.",
+  "about": "Little Days is a fictional family store for soft beginnings, playful discoveries, and the everyday in between.",
+  "tone": "playful",
+  "colors": [
+    "#fcf5ee",
+    "#354054",
+    "#df9b7b",
+    "#e5e2f2"
+  ],
+  "hero": "/media/hero.jpg",
+  "categories": [
+    {
+      "name": "Clothing",
+      "slug": "clothing",
+      "image": "/media/category-0.svg",
+      "description": "Explore our clothing edit."
+    },
+    {
+      "name": "Nursery",
+      "slug": "nursery",
+      "image": "/media/category-1.svg",
+      "description": "Explore our nursery edit."
+    },
+    {
+      "name": "Feeding",
+      "slug": "feeding",
+      "image": "/media/category-2.svg",
+      "description": "Explore our feeding edit."
+    },
+    {
+      "name": "Play",
+      "slug": "play",
+      "image": "/media/category-3.svg",
+      "description": "Explore our play edit."
+    },
+    {
+      "name": "Bath Time",
+      "slug": "bath-time",
+      "image": "/media/category-4.svg",
+      "description": "Explore our bath time edit."
+    },
+    {
+      "name": "Essentials",
+      "slug": "essentials",
+      "image": "/media/category-5.svg",
+      "description": "Explore our essentials edit."
+    }
+  ],
+  "products": [
+    {
+      "name": "Everyday Cotton Set",
+      "slug": "everyday-cotton-set",
+      "category": "clothing",
+      "price": 34,
+      "oldPrice": 41,
+      "badge": "Best seller",
+      "image": "/media/product-0.svg",
+      "description": "A considered everyday cotton set for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Knitted Baby Romper",
+      "slug": "knitted-baby-romper",
+      "category": "clothing",
+      "price": 42,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-1.svg",
+      "description": "A considered knitted baby romper for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Soft Cloud Blanket",
+      "slug": "soft-cloud-blanket",
+      "category": "nursery",
+      "price": 49,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-2.svg",
+      "description": "A considered soft cloud blanket for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Little Night Lamp",
+      "slug": "little-night-lamp",
+      "category": "nursery",
+      "price": 36,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-3.svg",
+      "description": "A considered little night lamp for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Silicone Feeding Set",
+      "slug": "silicone-feeding-set",
+      "category": "feeding",
+      "price": 28,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-4.svg",
+      "description": "A considered silicone feeding set for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "First Cup Duo",
+      "slug": "first-cup-duo",
+      "category": "feeding",
+      "price": 22,
+      "oldPrice": 26,
+      "badge": "Best seller",
+      "image": "/media/product-5.svg",
+      "description": "A considered first cup duo for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Stacking Rainbow Toy",
+      "slug": "stacking-rainbow-toy",
+      "category": "play",
+      "price": 32,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-6.svg",
+      "description": "A considered stacking rainbow toy for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Wooden Shape Sorter",
+      "slug": "wooden-shape-sorter",
+      "category": "play",
+      "price": 39,
+      "oldPrice": null,
+      "badge": "New",
+      "image": "/media/product-7.svg",
+      "description": "A considered wooden shape sorter for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Gentle Bubble Wash",
+      "slug": "gentle-bubble-wash",
+      "category": "bath-time",
+      "price": 18,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-8.svg",
+      "description": "A considered gentle bubble wash for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Hooded Bath Towel",
+      "slug": "hooded-bath-towel",
+      "category": "bath-time",
+      "price": 29,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-9.svg",
+      "description": "A considered hooded bath towel for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Changing Pouch",
+      "slug": "changing-pouch",
+      "category": "essentials",
+      "price": 48,
+      "oldPrice": 58,
+      "badge": "Best seller",
+      "image": "/media/product-10.svg",
+      "description": "A considered changing pouch for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Stroller Organizer",
+      "slug": "stroller-organizer",
+      "category": "essentials",
+      "price": 44,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-11.svg",
+      "description": "A considered stroller organizer for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is this a real online store?",
+      "a": "This is a storefront demo with sample products and prices. Checkout and account screens are for demonstration only."
+    },
+    {
+      "q": "Can I place an order?",
+      "a": "You can explore the cart and checkout flow, but no payment or order is submitted."
+    },
+    {
+      "q": "Are these product images and details final?",
+      "a": "No. Product names, prices, and artwork are placeholder content for this niche storefront."
+    },
+    {
+      "q": "How can I contact the store?",
+      "a": "Use the contact page to preview the form. Messages are not sent from this demo."
+    }
+  ]
+}
